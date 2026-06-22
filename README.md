@@ -12,7 +12,7 @@ Catch the "AI look", ship intentional craft — right inside Claude Code.
 
 <br/>
 
-<img src="assets/demo.svg" alt="Crisp catching AI design tells and polishing them away" width="760">
+<img src="assets/demo.gif" alt="Crisp catching AI design tells and polishing them away" width="760">
 
 </div>
 
