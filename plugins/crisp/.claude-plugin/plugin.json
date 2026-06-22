@@ -1,0 +1,25 @@
+{
+  "name": "crisp",
+  "displayName": "Crisp",
+  "version": "1.0.0",
+  "description": "Frontend design quality for AI agents: 24 design commands (audit, critique, polish, typeset, layout, colorize, craft, live, …) plus a local, deterministic anti-pattern detector that silently checks your UI edits. Fully local, no telemetry. Answers in the language you type.",
+  "author": {
+    "name": "Black-coffe",
+    "url": "https://github.com/Black-coffe"
+  },
+  "homepage": "https://github.com/Black-coffe/crisp",
+  "repository": "https://github.com/Black-coffe/crisp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "design",
+    "frontend",
+    "ux",
+    "accessibility",
+    "css",
+    "anti-patterns",
+    "lint",
+    "ui",
+    "typography",
+    "polish"
+  ]
+}

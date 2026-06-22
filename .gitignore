@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# Runtime state Crisp writes into PROJECTS (never part of this repo)
+.impeccable/
+
+# NOTE: node_modules under plugins/crisp/skills/crisp/ is intentionally committed
+# (Claude Code plugins do not run `npm install`; the detector ships its deps).

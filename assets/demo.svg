@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="372" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5">
+  <rect width="860" height="372" rx="12" fill="#0d1117"/>
+  <path d="M0 12 q0 -12 12 -12 h836 q12 0 12 12 v28 h-860 z" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="20" r="6" fill="#27c93f"/>
+  <text x="430" y="25" text-anchor="middle" fill="#8b949e" font-size="13">claude code · crisp</text>
+
+  <text x="26" y="78" fill="#8b949e">›</text>
+  <text x="44" y="78" fill="#c9d1d9">edit <tspan fill="#79c0ff">src/components/Pricing.tsx</tspan></text>
+
+  <text x="26" y="116" fill="#d97757" font-weight="bold">[crisp@1]</text>
+  <text x="96" y="116" fill="#c9d1d9">Design hook findings requiring review (2 issues):</text>
+
+  <text x="44" y="146" fill="#f0883e">• low-contrast</text>
+  <text x="168" y="146" fill="#8b949e">text #000 on #764ba2 — 3.3:1 (needs 4.5:1)</text>
+
+  <text x="44" y="173" fill="#f0883e">• ai-color-palette</text>
+  <text x="190" y="173" fill="#8b949e">purple/violet gradient — a classic AI tell</text>
+
+  <text x="26" y="213" fill="#8b949e">›</text>
+  <text x="44" y="213" fill="#c9d1d9">run <tspan fill="#79c0ff">/crisp polish</tspan></text>
+
+  <text x="26" y="245" fill="#3fb950">✓</text>
+  <text x="44" y="245" fill="#c9d1d9">contrast raised to 7.1:1 · palette swapped to brand tokens</text>
+  <text x="26" y="272" fill="#3fb950">✓</text>
+  <text x="44" y="272" fill="#c9d1d9">done — intentional, on-brand, ships clean</text>
+
+  <line x1="26" y1="304" x2="834" y2="304" stroke="#21262d"/>
+  <text x="26" y="332" fill="#6e7681" font-style="italic">100% local · deterministic · no LLM · no telemetry</text>
+  <text x="834" y="332" text-anchor="end" fill="#6e7681">/crisp · 24 commands</text>
+</svg>

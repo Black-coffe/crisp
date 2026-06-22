@@ -1,0 +1,12 @@
+{
+  "name": "crisp-skill-detector-deps",
+  "private": true,
+  "description": "Runtime deps for the impeccable skill detector (static-html + regex engines). Vendored in this archive so the skill works offline; the installer re-runs npm install only if missing.",
+  "dependencies": {
+    "css-select": "^5.2.2",
+    "css-tree": "^3.2.1",
+    "domutils": "^3.2.2",
+    "htmlparser2": "^10.0.0",
+    "marked": "^16.4.2"
+  }
+}
