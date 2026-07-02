@@ -1,16 +1,15 @@
 {
   "name": "crisp",
-  "owner": "Black-coffe",
+  "owner": {
+    "name": "Black-coffe"
+  },
   "description": "Crisp — frontend design-quality plugin for Claude Code.",
   "plugins": [
     {
       "name": "crisp",
       "displayName": "Crisp",
       "description": "Frontend design quality: 24 design commands + a local deterministic anti-pattern detector that auto-checks UI edits. Answers in your language.",
-      "source": {
-        "source": "relative-path",
-        "path": "./plugins/crisp"
-      }
+      "source": "./plugins/crisp"
     }
   ]
 }
